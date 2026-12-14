@@ -34,7 +34,7 @@
     "husky": "9.1.7",
     "jsdom": "29.1.1",
     "lint-staged": "17.7.0",
-    "oxlint": "1.97.0",
+    "oxlint": "1.98.0",
     "prettier": "3.10.3",
     "prettier-plugin-svelte": "4.1.1",
     "sharp": "0.35.6",
